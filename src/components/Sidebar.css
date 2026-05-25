@@ -1,0 +1,86 @@
+.sidebar {
+  width: 280px;
+  background-color: #2d3d2d;
+  border-right: 1px solid #3d4d3d;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  color: #e8d9c3;
+  font-weight: 600;
+}
+
+.ingredient-input {
+  margin-bottom: 20px;
+}
+
+.ingredient-input input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #4a7c59;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #3d4d3d;
+  color: #e8d9c3;
+}
+
+.ingredient-input input:focus {
+  outline: none;
+  border-color: #7cb342;
+  background-color: #4a5a4a;
+  box-shadow: 0 0 0 2px rgba(124, 179, 66, 0.2);
+}
+
+.ingredient-input input::placeholder {
+  color: #9a9a7e;
+}
+
+.ingredient-list {
+  flex: 1;
+}
+
+.empty-message {
+  color: #9a9a7e;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.ingredient-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #3d4d3d;
+  border: 1px solid #4a7c59;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #e8d9c3;
+}
+
+.ingredient-item span {
+  flex: 1;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #d4915f;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0 5px;
+  flex-shrink: 0;
+  transition: color 0.2s;
+}
+
+.remove-btn:hover {
+  color: #e8a876;
+}
